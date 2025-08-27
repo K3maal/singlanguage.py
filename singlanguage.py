@@ -42,7 +42,7 @@ while True:
              #cv2.FONT_HERSHEY_SIMPLEX, 1.5, (0,0,255), 3)
    
         elif total == 2:
-            cv2.putText(frame, "My name is Ali", (10, 100), cv2.FONT_HERSHEY_SIMPLEX, 1, (0,255,0), 2)
+            cv2.putText(frame, "My name is jan", (10, 100), cv2.FONT_HERSHEY_SIMPLEX, 1, (0,255,0), 2)
         elif total == 3:
             cv2.putText(frame, "I am a Kurd", (10, 100), cv2.FONT_HERSHEY_SIMPLEX, 1, (0,255,0), 2)
         elif total == 4:
